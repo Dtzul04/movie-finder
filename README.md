@@ -11,3 +11,6 @@ Create a movie finder application that allows users to search for movies using a
 ### Concepts
 
 Fetch API, LocalStorage, SessionStorage, Geolocation API (optional) 
+
+### AI Tools
+I have used CHatGPT to assist the topic of using FetchAPI and and reviewing the asynchronous javascript material. 
